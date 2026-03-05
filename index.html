@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poções por cura!</title>
+    <link rel="shortcut icon" href="https://i.postimg.cc/C1dKq4vC/potionRed.png" type="image/png">
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(100deg, rgb(12, 11, 11) , rgb(65, 64, 64), rgb(112, 112, 112), rgb(224, 223, 223));
+            color: whitesmoke;
+            margin: 0;
+        }
+        #potions{
+            margin-top: 30px;
+        }
+
+        img{
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Escolha uma poção:</h1>
+    </div>
+    <div id="potions">
+        <img src="https://i.postimg.cc/ydNDTKNZ/potionGreen.png" alt="Poção Verde" onclick="beberPocao('verde')" width="100">
+        <img src="https://i.postimg.cc/C1dKq4vC/potionRed.png" alt="Poção Vermelha" onclick="beberPocao('vermelha')" width="100">
+        <img src="https://i.postimg.cc/BnxPSNyX/potionBlue.png" alt="Poção Azul" onclick="beberPocao('azul')" width="100">
+    </div>
+    
+    <script>
+        function beberPocao(tipo) {
+            if (tipo === 'vermelha') {
+                alert("Você recuperou sua vida!");
+            }
+            else if (tipo === 'azul') {
+                alert("Que pena! Você se envenenou! Game Over.");
+            }
+            else {
+                alert("Você restaurou sua mana!");
+            }
+        }
+    </script>
+</body>
+</html>
